@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\cs-fd-lite.props" />
+</Project>

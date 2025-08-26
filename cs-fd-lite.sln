@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cs-fd-lite", "cs-fd-lite.csproj", "{D80EC767-13CD-99F6-C9A9-C4A57439B093}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cs-fd-lite.Tests", "cs-fd-lite.Tests\cs-fd-lite.Tests.csproj", "{CC70B700-FB16-8EF0-3A0A-925571FBC6A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D80EC767-13CD-99F6-C9A9-C4A57439B093}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D80EC767-13CD-99F6-C9A9-C4A57439B093}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D80EC767-13CD-99F6-C9A9-C4A57439B093}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D80EC767-13CD-99F6-C9A9-C4A57439B093}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC70B700-FB16-8EF0-3A0A-925571FBC6A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC70B700-FB16-8EF0-3A0A-925571FBC6A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC70B700-FB16-8EF0-3A0A-925571FBC6A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC70B700-FB16-8EF0-3A0A-925571FBC6A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5C130C6C-C834-4637-BD94-67142046DFED}
+	EndGlobalSection
+EndGlobal
